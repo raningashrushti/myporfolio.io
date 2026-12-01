@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shrushti Raninga — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Shrushti Raninga, a third-year Computer Science student building full-stack and AI-integrated web apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#F4F2FC;--surface:#FFFFFF;--ink:#1D1B3F;--muted:#5B5985;--line:#DCD8F2;
+  --accent:#E8465E;--accent-ink:#FFFFFF;--sun:#FFC24B;--teal:#0E8F7A;--chip:#EAE6FA;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#15142B;--surface:#1F1E3D;--ink:#EEECFF;--muted:#A9A6D3;--line:#363468;
+  --accent:#FF6B80;--accent-ink:#1D1B3F;--sun:#FFC24B;--teal:#3FD1B8;--chip:#2A2850;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15142B;--surface:#1F1E3D;--ink:#EEECFF;--muted:#A9A6D3;--line:#363468;--accent:#FF6B80;--accent-ink:#1D1B3F;--teal:#3FD1B8;--chip:#2A2850;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:22px;align-items:center;padding:22px 0;font-weight:500;flex-wrap:wrap}
+nav b{font:800 20px var(--display);margin-right:auto}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+h1{font:800 clamp(52px,9.5vw,112px)/.92 var(--display);letter-spacing:-.035em;margin:0 0 24px;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+h1 span{display:block}
+h1 .sur{color:var(--accent)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.lead{font-size:clamp(19px,2.2vw,23px);line-height:1.5;max-width:34ch;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);cursor:pointer;font-family:var(--body);font-size:16px;background:none;color:var(--ink)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-2px)}
+.facts{background:var(--surface);border:2px solid var(--ink);border-radius:22px;padding:8px 22px;box-shadow:8px 8px 0 var(--sun)}
+.facts div{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts strong{font:800 38px/1 var(--display);min-width:92px;color:var(--teal)}
+.facts span{color:var(--muted);font-size:15px;line-height:1.35}
+section{padding:72px 0 8px}
+h2{font:800 clamp(34px,5vw,52px)/1 var(--display);letter-spacing:-.025em;margin:0 0 12px}
+.sub{color:var(--muted);max-width:56ch;margin:0 0 32px}
+.work{display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
+.tabs{display:flex;flex-direction:column;gap:8px}
+.tab{text-align:left;font:500 16px/1.35 var(--body);padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.tab small{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.tab[aria-selected="true"]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.tab[aria-selected="true"] small{color:var(--bg);opacity:.8}
+.panel{background:var(--surface);border:2px solid var(--ink);border-radius:22px;padding:30px;min-height:360px}
+.panel h3{font:800 30px/1.1 var(--display);margin:0 0 6px;letter-spacing:-.02em}
+.panel .kind{color:var(--accent);font-weight:700;margin:0 0 16px}
+.panel p{margin:0 0 20px;max-width:62ch}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 20px;padding:0;list-style:none}
+.flow li{background:var(--chip);border-radius:10px;padding:7px 13px;font-weight:700;font-size:15px}
+.flow li+li::before{content:"";display:inline-block;width:12px;height:2px;background:var(--accent);margin-right:10px;vertical-align:middle}
+.panel ul.pts{margin:0;padding-left:20px;color:var(--muted)}
+.panel ul.pts li{margin-bottom:6px}
+.tl{border-left:3px solid var(--ink);margin:0;padding:0 0 0 28px;list-style:none}
+.tl li{position:relative;padding-bottom:30px}
+.tl li::before{content:"";position:absolute;left:-39px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--sun);border:3px solid var(--ink)}
+.tl h3{font:800 23px/1.2 var(--display);margin:0}
+.tl .when{color:var(--teal);font-weight:700;margin:2px 0 6px}
+.tl p{margin:0;max-width:64ch;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.skill{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:20px}
+.skill h3{font:800 19px var(--display);margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{background:var(--chip);border-radius:8px;padding:4px 11px;font-size:14.5px;font-weight:500}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.edu div{border-top:3px solid var(--ink);padding-top:14px}
+.edu h3{font:800 20px/1.25 var(--display);margin:0 0 4px}
+.edu p{margin:0;color:var(--muted);font-size:16px}
+.contact{margin:72px 0 0;background:var(--ink);color:var(--bg);border-radius:28px 28px 0 0;padding:56px 0 40px}
+.contact h2{margin-bottom:10px}
+.contact p{max-width:46ch;margin:0 0 26px;opacity:.85}
+.contact .btn{border-color:var(--bg);color:var(--bg)}
+.contact .btn.pri{background:var(--sun);border-color:var(--sun);color:#1D1B3F}
+.foot{margin-top:36px;font-size:14px;opacity:.65}
+@media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:24px}.work{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;padding-bottom:6px}.tab{min-width:210px;flex:0 0 auto}.panel{padding:22px}}
+@media (prefers-reduced-motion:reduce){h1{animation:none}html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main"><b>Shrushti R.</b><a href="#work">Projects</a><a href="#path">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/shrushti-raninga-9a6150351" target="_blank" rel="noopener">LinkedIn</a></nav>
+
+  <header class="hero">
+    <div>
+      <h1><span>Shrushti</span><span class="sur">Raninga</span></h1>
+      <p class="lead">Full-stack developer in the making. I build web apps that solve real problems, from animal rescue to campus attendance.</p>
+      <div class="btns"><a class="btn pri" href="#work">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div>
+    <aside class="facts" aria-label="At a glance">
+      <div><strong>100+</strong><span>DSA problems solved in C++ on LeetCode</span></div>
+      <div><strong>40+</strong><span>students mentored in HTML, CSS, JavaScript and Git</span></div>
+      <div><strong>5</strong><span>projects built and shipped, three of them full-stack</span></div>
+    </aside>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="sub">I’m a third-year Computer Science engineering student at Shri Sant Gajanan Maharaj College of Engineering, Shegaon. I like turning an everyday problem into a working product: React on the front, Node and a database behind it, and a bit of AI where it genuinely helps. I’m looking for a software development internship.</p>
+  </section>
+
+  <section id="work">
+    <h2>Projects</h2>
+    <p class="sub">Pick a project to see what it does and how it’s built.</p>
+    <div class="work">
+      <div class="tabs" role="tablist" aria-label="Projects" id="tabs"></div>
+      <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="path">
+    <h2>Experience</h2>
+    <p class="sub">Learning on the job, teaching others, and organising people.</p>
+    <ol class="tl">
+      <li><h3>Intern, ApexAIQ</h3><div class="when">6 weeks</div><p>Explored an agentless security platform: its architecture, API and connectors, and how security data flows from the Collector to the Dashboard. Studied HIPAA, CVE/CWE/NVD, vulnerability management and EOL/EOS concepts.</p></li>
+      <li><h3>Web Development Mentor, Fablab</h3><div class="when">Fablab member</div><p>Mentored 40+ students in HTML, CSS, JavaScript and Git through structured, hands-on sessions.</p></li>
+      <li><h3>Secretary, CSESA</h3><div class="when">Computer Science Engineering Students’ Association</div><p>Organised 3 technical seminars (2 college-level, 1 national-level), coordinating planning, logistics and speakers.</p></li>
+    </ol>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub">The tools I reach for most.</p>
+    <div class="skills">
+      <div class="skill"><h3>Languages</h3><div class="chips"><span>C++</span><span>Python</span><span>JavaScript</span></div></div>
+      <div class="skill"><h3>Web</h3><div class="chips"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>HTML</span><span>CSS</span></div></div>
+      <div class="skill"><h3>Data and backend</h3><div class="chips"><span>MongoDB</span><span>Supabase</span><span>PostgreSQL</span><span>REST APIs</span></div></div>
+      <div class="skill"><h3>Tools and more</h3><div class="chips"><span>Git</span><span>Power Apps</span><span>Excel</span><span>Google Sheets</span><span>Power BI</span><span>Machine Learning</span></div></div>
+    </div>
+  </section>
+
+  <section id="edu">
+    <h2>Education and certifications</h2>
+    <div class="edu">
+      <div><h3>B.E. Computer Science Engineering</h3><p>Shri Sant Gajanan Maharaj College of Engineering, Shegaon. Expected December 2028.</p></div>
+      <div><h3>NPTEL: Machine Learning</h3><p>IIT Madras.</p></div>
+      <div><h3>AWS: Amazon Bedrock and Prompt Engineering</h3><p>Generative AI foundations on AWS.</p></div>
+      <div><h3>Microsoft Office Specialist: Excel Associate</h3><p>In progress.</p></div>
+    </div>
+  </section>
+</div>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s build something.</h2>
+    <p>I’m open to software development internships. The quickest way to reach me is email.</p>
+    <div class="btns">
+      <a class="btn pri" href="mailto:shrushtiraninga012@gmail.com">shrushtiraninga012@gmail.com</a>
+      <button class="btn" id="copy" type="button">Copy email</button>
+      <a class="btn" href="https://www.linkedin.com/in/shrushti-raninga-9a6150351" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="tel:+919021837638">Call 9021837638</a>
+    </div>
+    <div class="foot">Shegaon, Maharashtra, India</div>
+  </div>
+</footer>
+
+<script>
+var P=[
+{n:"JeevSetu",s:"Animal rescue platform",k:"Full-stack · Deployed",d:"A rescue reporting and volunteer coordination platform. People report an animal in need, and volunteers pick up and update the status of each report. Speech-to-text lets someone describe a case by voice instead of typing.",f:["React.js","Express.js","Supabase","Gnani AI speech-to-text"],p:["Built and deployed end to end","Integrated Gnani AI speech-to-text for voice reports","Volunteer report-status management"]},
+{n:"Zynq",s:"Real-time chat app",k:"Full-stack",d:"A web chat application with accounts, group conversations, media sharing and live notifications.",f:["JavaScript","Node.js","MongoDB"],p:["Authentication","Group chats and media sharing","Real-time notifications"]},
+{n:"Fablab Attendance",s:"Digital attendance records",k:"Website · Published",d:"A website that replaces paper attendance registers for mentoring sessions with searchable digital records.",f:["Web","Searchable records"],p:["Replaced paper registers","Searchable history of every session"]},
+{n:"Placement Management",s:"Low-code workflow app",k:"Power Apps",d:"A placement workflow app built in Microsoft Power Apps to manage the placement process without custom code.",f:["Power Apps","Low-code workflow"],p:["Workflow built in Power Apps"]},
+{n:"Palm-Movement Snake & Ladder",s:"Gesture-controlled game",k:"Python · Computer vision",d:"A Snake & Ladder game you play with your hand. It reads palm movement from the camera in real time to control the game.",f:["Python","Real-time hand-gesture detection"],p:["Real-time gesture detection as the controller"]}
+];
+var tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
+function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function show(i){
+  [].forEach.call(tabs.children,function(b,j){b.setAttribute("aria-selected",j===i)});
+  var x=P[i];
+  panel.innerHTML='<h3>'+esc(x.n)+'</h3><p class="kind">'+esc(x.k)+'</p><p>'+esc(x.d)+'</p><ul class="flow" aria-label="Built with">'+x.f.map(function(a){return'<li>'+esc(a)+'</li>'}).join("")+'</ul><ul class="pts">'+x.p.map(function(a){return'<li>'+esc(a)+'</li>'}).join("")+'</ul>';
+}
+P.forEach(function(x,i){
+  var b=document.createElement("button");b.className="tab";b.type="button";b.setAttribute("role","tab");
+  b.innerHTML=esc(x.n)+'<small>'+esc(x.s)+'</small>';
+  b.onclick=function(){show(i)};tabs.appendChild(b);
+});
+show(0);
+document.getElementById("copy").onclick=function(){
+  var b=this,m="shrushtiraninga012@gmail.com";
+  function done(){b.textContent="Email copied";setTimeout(function(){b.textContent="Copy email"},2000)}
+  try{navigator.clipboard.writeText(m).then(done,function(){location.href="mailto:"+m})}catch(e){location.href="mailto:"+m}
+};
+</script>
+</body>
+</html>
